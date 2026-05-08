@@ -1,4 +1,4 @@
-alert("loaded");
+//alert("loaded");
 
 function greet() {
     var name = document.getElementById("nameInput").value;
